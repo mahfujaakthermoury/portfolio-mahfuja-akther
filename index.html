@@ -1,0 +1,995 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mahfuja Akther | Full Stack Developer Portfolio</title>
+
+  <link rel="icon" href="/assets/Dev.jpg" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+  <!-- daisy ui -->
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <!-- icon link -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/simple-icons-font@v15/font/simple-icons.min.css">
+
+  <style>
+    body {
+      background: #2B2A2D;
+      color: #F5F5F5;
+      font-family: "Inter", sans-serif;
+      overflow-x: hidden;
+    }
+
+    .primary-gradient {
+      background: linear-gradient(135deg,
+          #893C5D 0%,
+          #65305C 100%);
+    }
+
+    .glass {
+      background: #343236;
+      border: 1px solid #4A4750;
+      backdrop-filter: blur(14px);
+    }
+
+    .project-card:hover {
+      transform: translateY(-8px);
+      border-color: #893C5D;
+      box-shadow: 0 20px 40px rgba(137, 60, 93, .25);
+    }
+
+    @keyframes spin {
+      from {
+        transform: rotate(0deg);
+      }
+
+      to {
+        transform: rotate(360deg);
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <nav class="fixed top-0 w-full z-[100] glass border-b border-[#4A4750]">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <div class="flex items-center gap-2">
+        <div class="text-black md:hidden flex">
+          <div class="dropdown">
+            <div tabindex="0" role="button" class="btn btn-ghost btn-circle text-white">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+                stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h7" />
+              </svg>
+            </div>
+            <ul tabindex="-1"
+              class="menu menu-sm dropdown-content bg-base-100 rounded-box z-[9999] mt-3 w-52 p-2 shadow flex flex-col gap-2">
+              <li>
+                <a href="#home" class="hover:text-[#C77A9B] transition">
+                  Home
+                </a>
+              </li>
+              <li>
+                <a href="#about" class="hover:text-[#C77A9B] transition">
+                  About
+                </a>
+              </li>
+              <li>
+                <a href="#skills" class="hover:text-[#C77A9B] transition">
+                  Skills
+                </a>
+              </li>
+              <li>
+                <a href="#projects" class="hover:text-[#C77A9B] transition">
+                  Projects
+                </a>
+              </li>
+              <li>
+                <a href="#education" class="hover:text-[#C77A9B] transition">
+                  Education
+                </a>
+              </li>
+              <li>
+                <a href="#contact" class="hover:text-[#C77A9B] transition">
+                  Contact
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="flex items-center gap-2">
+          <div class="p-1 bg-[#893C5D] rounded-lg">
+            <img src="/assets/Dev.jpg" height="20" width="20" alt="">
+          </div>
+          <span class="font-bold text-lg sm:text-xl tracking-tight">Mahfuja Akther</span>
+        </div>
+      </div>
+
+      <div class="hidden md:flex gap-8 text-sm font-medium text-gray-400">
+        <a href="#home" class="hover:text-[#C77A9B] transition">Home</a>
+        <a href="#about" class="hover:text-[#C77A9B] transition">About</a>
+        <a href="#skills" class="hover:text-[#C77A9B] transition">Skills</a>
+        <a href="#projects" class="hover:text-[#C77A9B] transition">Projects</a>
+        <a href="#education" class="hover:text-[#C77A9B] transition">Education</a>
+        <a href="#contact" class="hover:text-[#C77A9B] transition">Contact</a>
+      </div>
+
+      <a href="#contact"
+        class="primary-gradient px-5 py-2 rounded-full text-sm font-bold hover:scale-105 transition shadow-[0_0_25px_rgba(137,60,93,.45)]">
+        Contact
+      </a>
+    </div>
+  </nav>
+
+  <section id="home" class="min-h-screen flex items-center pt-20 px-5 sm:px-6 lg:px-5 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+    <div class="grid md:grid-cols-2 gap-12 items-center justify-between w-full">
+      <div data-aos="fade-right">
+        <h1 class="xl:text-6xl lg:text-5xl md:text-4xl sm:text-3xl text-2xl font-black mb-6">
+          I'm <span class="text-[#893C5D]">Mahfuja</span><br />
+          <span id="typed" class="text-white lg:text-5xl md:text-4xl sm:text-3xl text-xl"></span>
+        </h1>
+        <p class="text-gray-400 text-lg max-w-lg mb-8 leading-relaxed">
+          I develop scalable web applications with clean architecture, optimized performance, and smooth user
+          experience.
+        </p>
+        <div class="flex gap-4 items-center flex-wrap">
+          <a href="#projects"
+            class="primary-gradient px-5 sm:px-6 lg:px-8 py-4 rounded-2xl font-bold flex items-center gap-2 hover:shadow-[0_0_20px_rgba(168,85,247,0.4)] transition">
+            View Projects <i data-lucide="arrow-right" class="w-5 h-5"></i>
+          </a>
+          <!-- download cv btn -->
+          <a href="./assets/Mahfuja Akther-CV.pdf" download
+            class="primary-gradient px-5 sm:px-6 lg:px-8 py-4 rounded-2xl font-bold flex items-center gap-2 hover:shadow-[0_0_20px_rgba(168,85,247,0.4)] transition">
+            Download CV <i data-lucide="arrow-down" class="w-5 h-5"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="relative" data-aos="fade-left">
+        <div class=" absolute -inset-4 bg-[#C77A9B] rounded-full blur-3xl opacity-10"></div>
+        <img src="./assets/0001.jfif" alt="Profile"
+          class="relative w-full max-w-md mx-auto rounded-[2rem] border border-[#4A4750] grayscale hover:grayscale-0 transition duration-700" />
+
+        <div
+          class="flex items-center justify-center absolute -bottom-6 -left-5 glass p-4 rounded-2xl border border-[#893C5D]/40 shadow-2xl animate-bounce-slow">
+          <p class="text-gray-400 hover:text-[#C77A9B] font-bold text-base">FOLLOW ME ON:
+          <div class="flex items-center gap-4">
+            </p>
+            <!-- GitHub -->
+            <a href="https://github.com/mahfujaakthermoury" target="_blank"
+              class="w-8 h-8 flex items-center justify-center glass rounded-xl hover:bg-[#893C5D] transition group">
+              <i class="si si-github text-white text-lg group-hover:scale-110 transition"></i>
+            </a>
+
+            <!-- LinkedIn -->
+            <a href="https://www.linkedin.com/in/mahfuja-akther-849075299" target="_blank"
+              class="w-8 h-8 flex items-center justify-center glass rounded-xl hover:bg-[#893C5D] transition group">
+
+              <svg class="w-5 h-5 text-white group-hover:scale-110 transition" fill="currentColor" viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg">
+                <path d="M20.447 20.452H17.2v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 
+      0-2.136 1.445-2.136 2.939v5.667H9.963V9h3.112v1.561h.045c.434-.823 
+      1.494-1.69 3.076-1.69 3.289 0 3.894 2.164 3.894 4.977v6.604zM5.337 
+      7.433a1.804 1.804 0 1 1 0-3.608 1.804 1.804 0 0 1 0 3.608zM6.814 
+      20.452H3.861V9h2.953v11.452zM22.225 0H1.771C.792 0 0 .774 0 
+      1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 
+      24 22.271V1.729C24 .774 23.2 0 22.222 0z" />
+              </svg>
+            </a>
+            <!-- X -->
+            <a href="https://x.com" target="_blank"
+              class="w-8 h-8 flex items-center justify-center glass rounded-xl hover:bg-[#893C5D] transition group">
+              <i class="si si-x text-white text-lg group-hover:scale-110 transition"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="py-24 px-5 sm:px-6 lg:px-8 max-w-7xl mx-auto overflow-hidden">
+    <div class="grid md:grid-cols-2 gap-16 items-center">
+      <div class="relative" data-aos="fade-right">
+        <div class="absolute -inset-4 bg-[#893C5D]/20 rounded-[2.5rem] blur-2xl"></div>
+        <div class="relative glass rounded-[2.5rem] p-4 border border-[#4A4750]">
+          <img src="/assets/02.jfif" alt="Coding" class="rounded-[2rem] w-full h-full object-cover shadow-2xl" />
+        </div>
+      </div>
+
+      <div class="space-y-6" data-aos="fade-left">
+        <h4 class="text-[#893C5D] font-bold tracking-widest uppercase text-sm">
+          About Me
+        </h4>
+        <div class="w-10 h-1 border rounded-3xl bg-white mb-3"></div>
+
+        <h2 class="md:text-3xl sm:text-2xl text-xl lg:text-5xl font-black leading-tight">
+          Bridging Design with <br />
+          <span class="text-[#893C5D]">Full-Stack</span> Code.
+        </h2>
+
+        <p class="text-gray-400 leading-relaxed md:text-lg">
+          I am a MERN Stack Developer passionate about building modern, scalable, and user-friendly web applications. I
+          enjoy turning ideas into real-world solutions using React, Node.js, Express, and MongoDB, with a strong focus
+          on clean code and responsive design.
+
+        </p>
+
+        <p class="text-gray-400 leading-relaxed md:text-lg">
+          Outside of programming, I enjoy exploring new technologies, and improving my
+          skills continuously. I also like spending time on creative activities.
+
+          My goal is to grow as a professional full-stack developer, contribute to impactful projects, and grow into a
+          role where I can build innovative digital systems that solve real-world problems.
+        </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="py-24 glass">
+    <div class="max-w-7xl mx-auto">
+      <div class=" max-w-7xl mx-auto mb-20" data-aos="fade-up">
+        <h4 class="text-[#893C5D] font-bold tracking-widest uppercase text-sm mb-2">
+          My Skills
+        </h4>
+        <div class="w-10 h-1 border rounded-3xl bg-white mb-5"></div>
+        <h2 class="lg:text-4xl md:text-3xl sm:text-2xl text-xl font-black mb-6">
+          What I Do <span class="text-[#893C5D]">Best</span>
+        </h2>
+        <p class="text-gray-400">
+          Modern tools and frameworks I rely on to design and develop efficient web solutions.
+        </p>
+      </div>
+
+      <div id="skills-container"></div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+        <!-- FRONTEND -->
+        <div
+          class="group relative p-8 rounded-3xl border border-white/10 bg-[#1a1a1a]/60 backdrop-blur-xl hover:border-[#893C5D]/50 transition-all duration-500 hover:-translate-y-2">
+
+          <div
+            class="w-14 h-14 rounded-2xl flex items-center justify-center mb-6 bg-[#893C5D]/10 group-hover:scale-110 transition">
+            <i data-lucide="layout" class="text-[#893C5D] w-7 h-7"></i>
+          </div>
+
+          <h3 class="text-xl font-bold mb-6 text-white">Frontend</h3>
+
+          <div class="space-y-5 text-sm text-gray-400">
+
+            <!-- React -->
+            <div>
+              <div class="flex justify-between items-center mb-1">
+                <span class="flex items-center gap-2">
+                  <i data-lucide="atom" class="w-4 h-4 text-[#893C5D]"></i>
+                  React.js
+                </span>
+                <span class="text-[#893C5D]">90%</span>
+              </div>
+              <div class="h-1.5 bg-white/10 rounded-full overflow-hidden">
+                <div class="h-full bg-[#893C5D] w-[90%]"></div>
+              </div>
+            </div>
+
+            <!-- Next -->
+            <div>
+              <div class="flex justify-between items-center mb-1">
+                <span class="flex items-center gap-2">
+                  <i data-lucide="layers" class="w-4 h-4 text-[#893C5D]"></i>
+                  Next.js
+                </span>
+                <span class="text-[#893C5D]">70%</span>
+              </div>
+              <div class="h-1.5 bg-white/10 rounded-full overflow-hidden">
+                <div class="h-full bg-[#893C5D] w-[70%]"></div>
+              </div>
+            </div>
+
+            <!-- Tailwind -->
+            <div>
+              <div class="flex justify-between items-center mb-1">
+                <span class="flex items-center gap-2">
+                  <i data-lucide="palette" class="w-4 h-4 text-[#893C5D]"></i>
+                  Tailwind CSS
+                </span>
+                <span class="text-[#893C5D]">95%</span>
+              </div>
+              <div class="h-1.5 bg-white/10 rounded-full overflow-hidden">
+                <div class="h-full bg-[#893C5D] w-[95%]"></div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- BACKEND -->
+        <div
+          class="group relative p-8 rounded-3xl border border-white/10 bg-[#1a1a1a]/60 backdrop-blur-xl hover:border-[#DCC3AA]/50 transition-all duration-500 hover:-translate-y-2">
+
+          <div
+            class="w-14 h-14 rounded-2xl flex items-center justify-center mb-6 bg-blue-500/10 group-hover:scale-110 transition">
+            <i data-lucide="server" class="text-[#DCC3AA] w-7 h-7"></i>
+          </div>
+
+          <h3 class="text-xl font-bold mb-6 text-white">Backend</h3>
+
+          <div class="space-y-5 text-sm text-gray-400">
+
+            <!-- Node -->
+            <div>
+              <div class="flex justify-between items-center mb-1">
+                <span class="flex items-center gap-2">
+                  <i data-lucide="cpu" class="w-4 h-4 text-[#DCC3AA]"></i>
+                  Node.js
+                </span>
+                <span class="text-[#DCC3AA]">80%</span>
+              </div>
+              <div class="h-1.5 bg-white/10 rounded-full overflow-hidden">
+                <div class="h-full bg-[#DCC3AA] w-[80%]"></div>
+              </div>
+            </div>
+
+            <!-- Express -->
+            <div>
+              <div class="flex justify-between items-center mb-1">
+                <span class="flex items-center gap-2">
+                  <i data-lucide="zap" class="w-4 h-4 text-[#DCC3AA]"></i>
+                  Express.js
+                </span>
+                <span class="text-[#DCC3AA]">70%</span>
+              </div>
+              <div class="h-1.5 bg-white/10 rounded-full overflow-hidden">
+                <div class="h-full bg-[#DCC3AA] w-[70%]"></div>
+              </div>
+            </div>
+
+            <!-- Firebase -->
+            <div>
+              <div class="flex justify-between items-center mb-1">
+                <span class="flex items-center gap-2">
+                  <i data-lucide="flame" class="w-4 h-4 text-[#DCC3AA]"></i>
+                  Firebase
+                </span>
+                <span class="text-[#DCC3AA]">70%</span>
+              </div>
+              <div class="h-1.5 bg-white/10 rounded-full overflow-hidden">
+                <div class="h-full bg-[#DCC3AA] w-[70%]"></div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- DATABASE -->
+        <div
+          class="group relative p-8 rounded-3xl border border-white/10 bg-[#1a1a1a]/60 backdrop-blur-xl hover:border-[#468A9A]/50 transition-all duration-500 hover:-translate-y-2">
+
+          <div
+            class="w-14 h-14 rounded-2xl flex items-center justify-center mb-6 bg-green-500/10 group-hover:scale-110 transition">
+            <i data-lucide="database" class="text-[#468A9A] w-7 h-7"></i>
+          </div>
+
+          <h3 class="text-xl font-bold mb-6 text-white">Database</h3>
+
+          <div class="space-y-5 text-sm text-gray-400">
+
+            <div>
+              <div class="flex justify-between items-center mb-1">
+                <span class="flex items-center gap-2">
+                  <i data-lucide="database" class="w-4 h-4 text-[#468A9A]"></i>
+                  MongoDB
+                </span>
+                <span class="text-[#468A9A]">80%</span>
+              </div>
+              <div class="h-1.5 bg-white/10 rounded-full overflow-hidden">
+                <div class="h-full bg-[#468A9A] w-[80%]"></div>
+              </div>
+            </div>
+
+            <div>
+              <div class="flex justify-between items-center mb-1">
+                <span class="flex items-center gap-2">
+                  <img src="https://cdn.simpleicons.org/firebase/468A9A" class="w-4 h-4" />
+                  Firebase
+                </span>
+                <span class="text-[#468A9A]">80%</span>
+              </div>
+              <div class="h-1.5 bg-white/10 rounded-full overflow-hidden">
+                <div class="h-full bg-[#468A9A] w-[80%]"></div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- TOOLS -->
+        <div
+          class="group relative p-8 rounded-3xl border border-white/10 bg-[#1a1a1a]/60 backdrop-blur-xl hover:border-orange-500/50 transition-all duration-500 hover:-translate-y-2">
+
+          <div
+            class="w-14 h-14 rounded-2xl flex items-center justify-center mb-6 bg-orange-500/10 group-hover:scale-110 transition">
+            <i data-lucide="wrench" class="text-[#BA6A4C] w-7 h-7"></i>
+          </div>
+
+          <h3 class="text-xl font-bold mb-6 text-white">Tools</h3>
+
+          <div class="space-y-5 text-sm text-gray-400">
+
+            <div>
+              <div class="flex justify-between items-center mb-1">
+                <span class="flex items-center gap-2">
+                  <i data-lucide="git-branch" class="w-4 h-4 text-[#BA6A4C]"></i>
+                  Git & GitHub
+                </span>
+                <span class="text-[#BA6A4C]">80%</span>
+              </div>
+              <div class="h-1.5 bg-white/10 rounded-full overflow-hidden">
+                <div class="h-full bg-[#BA6A4C] w-[80%]"></div>
+              </div>
+            </div>
+
+            <div>
+              <div class="flex justify-between items-center mb-1">
+                <span class="flex items-center gap-2">
+                  <img src="https://cdn.simpleicons.org/figma/BA6A4C" class="w-4 h-4 text-[#BA6A4C]" />
+                  Figma
+                </span>
+                <span class="text-[#BA6A4C]">70%</span>
+              </div>
+              <div class="h-1.5 bg-white/10 rounded-full overflow-hidden">
+                <div class="h-full bg-[#BA6A4C] w-[70%]"></div>
+              </div>
+            </div>
+
+            <div>
+              <div class="flex justify-between items-center mb-1">
+                <span class="flex items-center gap-2">
+                  <svg class="w-4 h-4 text-[#BA6A4C]" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                      d="M17.9 2.3c-.5-.2-1.1-.1-1.5.3L9.4 8.6 5.7 6.2c-.4-.3-1-.3-1.4 0l-1.5 1.2c-.6.5-.6 1.4 0 1.9L6.6 12l-3.8 2.7c-.6.5-.6 1.4 0 1.9l1.5 1.2c.4.3 1 .3 1.4 0l3.7-2.4 7 5.9c.4.4 1 .5 1.5.3.5-.2.8-.7.8-1.2V3.5c0-.5-.3-1-.8-1.2z" />
+                  </svg>
+
+                  VS Code
+                </span>
+                <span class="text-[#BA6A4C]">80%</span>
+              </div>
+
+              <div class="h-1.5 bg-white/10 rounded-full overflow-hidden">
+                <div class="h-full bg-[#BA6A4C] w-[80%] transition-all duration-500"></div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="py-32 px-5 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+    <div class="flex justify-between items-end mb-16" data-aos="fade-up">
+      <div>
+        <h4 class="text-[#893C5D] font-bold tracking-widest uppercase text-sm mb-2">
+          My Projects
+        </h4>
+        <div class="w-10 h-1 border rounded-3xl bg-white mb-5"></div>
+        <h2 class="lg:text-4xl md:text-3xl text-2xl font-bold mb-4">
+          Featured <span class="text-[#893C5D]">Works</span>
+        </h2>
+        <p class="text-gray-400">
+          Showcasing my full-stack and frontend projects built with React, Node.js, and MongoDB.
+        </p>
+      </div>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <div
+        class="project-card glass rounded-[2rem] overflow-hidden transition-all duration-500 border border-white/5 cursor-pointer"
+        onclick="openModal('club')" data-aos="fade-up" data-aos-delay="200">
+        <img src="/assets/P1.PNG" class="w-full h-48 object-cover" alt="ScholarStream" />
+        <div class="p-8">
+          <h3 class="text-xl font-bold mb-3">ClubSphere</h3>
+          <p class="text-gray-400 text-sm mb-6">
+            MERN Stack Club management platform.
+          </p>
+          <button class="primary-gradient px-4 py-2 rounded-xl font-bold text-sm w-full">
+            View Details
+          </button>
+        </div>
+      </div>
+
+      <div
+        class="project-card glass rounded-[2rem] overflow-hidden transition-all duration-500 border border-white/5 cursor-pointer"
+        onclick="openModal('hub')" data-aos="fade-up">
+        <img src="/assets/P2.PNG" class="w-full h-48 object-cover" alt="IE Hub" />
+        <div class="p-8">
+          <h3 class="text-xl font-bold mb-3">Import-Export Hub</h3>
+          <p class="text-gray-400 text-sm mb-6">
+            Morder platform for Import-Export management.
+          </p>
+          <button class="primary-gradient px-4 py-2 rounded-xl font-bold text-sm w-full">
+            View Details
+          </button>
+        </div>
+      </div>
+
+      <div
+        class="project-card glass rounded-[2rem] overflow-hidden transition-all duration-500 border border-white/5 cursor-pointer"
+        onclick="openModal('nature')" data-aos="fade-up" data-aos-delay="100">
+        <img src="/assets/P3.PNG" class="w-full h-48 object-cover" alt="E.martBD" />
+        <div class="p-8">
+          <h3 class="text-xl font-bold mb-3">NatureBloom Trust</h3>
+          <p class="text-gray-400 text-sm mb-6">
+            Next.js based environmental Organization.
+          </p>
+          <button class="primary-gradient px-4 py-2 rounded-xl font-bold text-sm w-full">
+            View Details
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div id="projectModal" class="fixed inset-0 z-[100] hidden items-center justify-center p-4">
+      <div class="absolute inset-0 bg-black/90 backdrop-blur-md" onclick="closeModal()"></div>
+
+      <div
+        class="glass border border-[#4A4750] w-full max-w-3xl max-h-[90vh] overflow-y-auto rounded-[2.5rem] relative z-10 scale-95 transition-transform duration-300 shadow-2xl">
+        <button onclick="closeModal()"
+          class="absolute top-6 right-6 text-white/50 hover:text-white z-20 bg-white/10 p-2 rounded-full">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+
+        <div id="modalBody"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="education" class="py-24 mx-auto glass">
+    <div class="px-5 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+      <!-- Title -->
+      <div class="mb-16" data-aos="fade-up">
+        <h4 class="text-[#893C5D] font-bold tracking-widest uppercase text-sm mb-2">
+          Education
+        </h4>
+        <div class="h-1 w-10 bg-white rounded-3xl mb-5"></div>
+
+        <h2 class="lg:text-4xl md:text-3xl sm:text-2xl text-xl font-black mb-4">
+          My Academic <span class="text-[#893C5D]">Journey</span>
+        </h2>
+        <p class="text-gray-400  mx-auto">
+          My academic background that helped me build a strong foundation in programming and problem-solving.
+        </p>
+      </div>
+
+      <!-- Timeline -->
+      <div class="relative border-l border-[#4A4750] ml-8 max-w-6xl">
+
+        <!-- Item 1 -->
+        <div class="mb-12 ml-6" data-aos="fade-up">
+          <div class="absolute w-4 h-4 bg-[#893C5D] rounded-full -left-2 border-4 border-[#2B2A2D]"></div>
+
+          <div class="glass p-6 rounded-2xl border border-[#4A4750] hover:border-[#893C5D] transition">
+            <h3 class="text-xl font-bold">BSc in Computer Science & Engineering</h3>
+            <p class="text-gray-400 text-sm mt-1">
+              RTM Al-Kabir Technical University
+            </p>
+            <span class="text-xs text-[#C77A9B] font-bold uppercase tracking-widest">
+              2023 – Present
+            </span>
+
+            <p class="text-gray-400 mt-4 text-sm leading-relaxed">
+              Studying core computer science and engineering subjects including programming, database systems, web
+              development, and software engineering principles.
+            </p>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="mb-2 ml-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="absolute w-4 h-4 bg-[#893C5D] rounded-full -left-2 border-4 border-[#2B2A2D]"></div>
+
+          <div class="glass p-6 rounded-2xl border border-[#4A4750] hover:border-[#893C5D] transition">
+            <h3 class="text-xl font-bold">Diploma in Computer Engineering</h3>
+            <p class="text-gray-400 text-sm mt-1">
+              Sylhet Polytechnic Institute
+            </p>
+            <span class="text-xs text-[#C77A9B] font-bold uppercase tracking-widest">
+              2018-2022
+            </span>
+
+            <p class="text-gray-400 mt-4 text-sm leading-relaxed">
+              Gained strong knowledge in computer science fundamentals, including coding, database management, and
+              system design, which developed my interest in software development.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="py-28 max-w-6xl mx-auto">
+
+    <div class="grid md:grid-cols-2 gap-12 items-center">
+
+      <!-- LEFT SIDE -->
+      <div data-aos="fade-right" class="space-y-6">
+        <h4 class="text-[#893C5D] font-bold tracking-widest uppercase text-sm">
+          Contact Me
+        </h4>
+        <div class="w-10 h-1 border rounded-3xl bg-white mb-3"></div>
+        <h2 class="text-4xl md:text-5xl font-black leading-tight">
+          Let’s build something <br />
+          <span class="text-[#893C5D]">amazing together</span>
+        </h2>
+
+        <p class="text-gray-500 text-lg leading-relaxed">
+          I’m currently open to freelance work and full-time opportunities.
+          If you have a project in mind, feel free to reach out — I usually reply as soon as possible.
+        </p>
+
+        <div class="space-y-4 text-gray-500">
+
+          <div class="flex items-center gap-3">
+            <i data-lucide="mail" class="w-5 h-5 text-[#893C5D]"></i>
+            <span>mahfujaakther186630@gmail.com</span>
+          </div>
+
+          <div class="flex items-center gap-3">
+            <i data-lucide="map-pin" class="w-5 h-5 text-[#893C5D]"></i>
+            <span>Sylhet, Bangladesh</span>
+          </div>
+
+          <div class="flex items-center gap-3">
+            <i data-lucide="briefcase" class="w-5 h-5 text-[#893C5D]"></i>
+            <span>Available for freelance & remote jobs</span>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- RIGHT SIDE FORM -->
+      <div data-aos="fade-left" class="glass p-6 sm:p-8 rounded-3xl border border-gray-700/50 shadow-2xl">
+        <form action="https://formspree.io/f/xnjyyvop" method="POST" class="space-y-4">
+          <div>
+            <label class="block text-xs font-bold uppercase tracking-wider text-gray-400 mb-2">Full Name</label>
+            <input type="text" name="name" placeholder="Write full name" required class="w-full p-4 rounded-xl bg-[#1c1c1c] border border-[#4A4750] focus:border-[#893C5D] text-white outline-none text-sm transition-all focus:ring-1 focus:ring-[#893C5D]" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold uppercase tracking-wider text-gray-400 mb-2">Email Address</label>
+            <input type="email" name="email" placeholder="write@example.com" required class="w-full p-4 rounded-xl bg-[#1c1c1c] border border-[#4A4750] focus:border-[#893C5D] text-white outline-none text-sm transition-all focus:ring-1 focus:ring-[#893C5D]" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold uppercase tracking-wider text-gray-400 mb-2">Message</label>
+            <textarea name="message" rows="4" placeholder="Write your message details..." required class="w-full p-4 rounded-xl bg-[#1c1c1c] border border-[#4A4750] focus:border-[#893C5D] text-white outline-none text-sm transition-all focus:ring-1 focus:ring-[#893C5D] resize-none"></textarea>
+          </div>
+          <button type="submit"
+            class="w-full primary-gradient py-4 rounded-xl font-bold text-white hover:scale-[1.02] transition shadow-lg">
+
+            Send Message
+          </button>
+        </form>
+      </div>
+      
+
+    </div>
+
+  </section>
+  <footer class="relative mt-20 glass border-t border-white/5 pt-16 pb-8 overflow-hidden">
+    <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-[#893C5D]/20 rounded-full blur-[120px]"></div>
+
+    <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+        <div class="col-span-1 md:col-span-1 space-y-6" data-aos="fade-up">
+          <div class="flex items-center gap-2">
+            <div class="p-1 bg-[#893C5D] rounded-lg">
+              <img src="/assets/Dev.jpg" height="20" width="20" alt="">
+            </div>
+            <span class="font-bold text-xl tracking-tighter uppercase">Mahfuja Akther</span>
+          </div>
+          <p class="text-gray-400 text-sm leading-relaxed">
+            Building clean, responsive, and impactful web experiences with modern technologies.
+          </p>
+        </div>
+
+        <div class="space-y-6" data-aos="fade-up" data-aos-delay="100">
+          <h4 class="font-bold text-white uppercase tracking-widest text-xs">
+            Quick Links
+          </h4>
+          <ul class="space-y-3 text-gray-400 text-sm">
+            <li>
+              <a href="#home" class="hover:text-[#C77A9B] transition flex items-center gap-2"><i
+                  data-lucide="chevron-right" class="w-3 h-3"></i> Home</a>
+            </li>
+            <li>
+              <a href="#projects" class="hover:text-[#C77A9B] transition flex items-center gap-2"><i
+                  data-lucide="chevron-right" class="w-3 h-3"></i>
+                Projects</a>
+            </li>
+            <li>
+              <a href="#skills" class="hover:text-[#C77A9B] transition flex items-center gap-2"><i
+                  data-lucide="chevron-right" class="w-3 h-3"></i> Skills</a>
+            </li>
+            <li>
+              <a href="#about" class="hover:text-[#C77A9B] transition flex items-center gap-2"><i
+                  data-lucide="chevron-right" class="w-3 h-3"></i> About
+                Me</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="space-y-6" data-aos="fade-up" data-aos-delay="200">
+          <h4 class="font-bold text-white uppercase tracking-widest text-xs">
+            Services
+          </h4>
+          <ul class="space-y-3 text-gray-400 text-sm">
+            <li class="flex items-center gap-2">
+              <i data-lucide="circle" class="w-2 h-2 fill-[#893C5D] text-[#893C5D]"></i>
+              Frontend Development
+            </li>
+            <li class="flex items-center gap-2">
+              <i data-lucide="circle" class="w-2 h-2 fill-[#893C5D] text-[#893C5D]"></i>
+              MERN Stack Development
+            </li>
+            <li class="flex items-center gap-2">
+              <i data-lucide="circle" class="w-2 h-2 fill-[#893C5D] text-[#893C5D]"></i>
+              API Integration
+            </li>
+            <li class="flex items-center gap-2">
+              <i data-lucide="circle" class="w-2 h-2 fill-[#893C5D] text-[#893C5D]"></i>
+              Responsive Design
+            </li>
+          </ul>
+        </div>
+
+        <div class="space-y-6" data-aos="fade-up" data-aos-delay="300">
+          <h4 class="font-bold text-white uppercase tracking-widest text-xs">
+            Contact Info
+          </h4>
+          <div class="space-y-4">
+            <div class="flex items-start gap-3">
+              <i data-lucide="mail" class="w-5 h-5 text-[#893C5D] mt-1"></i>
+              <span class="text-gray-400 text-sm">mahfujaakther186630@gmail.com</span>
+            </div>
+            <div class="flex items-start gap-3">
+              <i data-lucide="map-pin" class="w-5 h-5 text-[#893C5D] mt-1"></i>
+              <span class="text-gray-400 text-sm">Sylhet, Bangladesh</span>
+            </div>
+            <div class="flex items-center gap-4">
+
+              <!-- GitHub -->
+              <a href="https://github.com/mahfujaakthermoury" target="_blank"
+                class="w-10 h-10 flex items-center justify-center glass rounded-xl hover:bg-[#893C5D] transition group">
+                <i class="si si-github text-white text-lg group-hover:scale-110 transition"></i>
+              </a>
+
+              <!-- LinkedIn -->
+              <a href="https://www.linkedin.com/in/mahfuja-akther-849075299" target="_blank"
+                class="w-10 h-10 flex items-center justify-center glass rounded-xl hover:bg-[#893C5D] transition group">
+
+                <svg class="w-5 h-5 text-white group-hover:scale-110 transition" fill="currentColor" viewBox="0 0 24 24"
+                  xmlns="http://www.w3.org/2000/svg">
+                  <path d="M20.447 20.452H17.2v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 
+      0-2.136 1.445-2.136 2.939v5.667H9.963V9h3.112v1.561h.045c.434-.823 
+      1.494-1.69 3.076-1.69 3.289 0 3.894 2.164 3.894 4.977v6.604zM5.337 
+      7.433a1.804 1.804 0 1 1 0-3.608 1.804 1.804 0 0 1 0 3.608zM6.814 
+      20.452H3.861V9h2.953v11.452zM22.225 0H1.771C.792 0 0 .774 0 
+      1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 
+      24 22.271V1.729C24 .774 23.2 0 22.222 0z" />
+                </svg>
+
+              </a>
+
+              <!-- X -->
+              <a href="https://x.com" target="_blank"
+                class="w-10 h-10 flex items-center justify-center glass rounded-xl hover:bg-[#893C5D] transition group">
+                <i class="si si-x text-white text-lg group-hover:scale-110 transition"></i>
+              </a>
+
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="pt-8 border-t border-white/5 flex flex-col md:flex-row justify-center items-center gap-4 text-gray-500 text-xs">
+        <p>
+          All rights reserved by <span class="text-white font-bold">Mahfuja Akther</span> © 2026.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    // Start Lucide Icons
+    lucide.createIcons();
+
+    // Start AOS Animations
+    AOS.init({ duration: 1000, once: true });
+
+    // Typed.js Animation
+    new Typed("#typed", {
+      strings: [
+        "Frontend Developer",
+        "MERN Developer",
+        "Full Stack Explorer",
+      ],
+      typeSpeed: 60,
+      backSpeed: 40,
+      loop: true,
+    });
+
+    const projectData = {
+      club: {
+        title: "ClubSphere -  Club Management Platform",
+        image: "/assets/P1.PNG",
+        details:
+          "A modern club management platform designed to simplify membership management, event organization, and community engagement, built with the latest web technologies.",
+        features: [
+          "JWT-based session handling with NextAuth",
+          "Google & Credentials based OAuth integration",
+          "Complex Product Filtering & Search system",
+          "Optimized Image handling using Next/Image",
+        ],
+        tech: [
+          "React.js",
+          "Node.js",
+          "Express.js",
+          "MongoDB",
+          "Stripe API",
+          "JWT",
+          "Recharts",
+        ],
+        github: "https://github.com/mahfujaakthermoury/club-sphere",
+        live: "https://lustrous-sherbet-1d11fb.netlify.app/",
+      },
+      hub: {
+        title: "Import-Export Hub - Global Trade Management",
+        image: "/assets/P2.PNG",
+        details:
+          "A comprehensive import-export management platform designed to streamline global trade operations, inventory management, and business transactions using the MERN stack.",
+        features: [
+          "Real-time Stock Management using MongoDB $inc",
+          "Firebase Authentication for secure user access",
+          "Dynamic data fetching with TanStack Query",
+          "Responsive inventory dashboard for admins",
+        ],
+        tech: [
+          "React.js",
+          "Node.js",
+          "Express",
+          "MongoDB",
+          "Firebase",
+          "Tailwind",
+        ],
+        github: "https://github.com/mahfujaakthermoury/import-export-hub-client-side",
+        live: "https://chipper-donut-6bbd5b.netlify.app/",
+      },
+      nature: {
+        title: "NatureBloom Trust - Mordan Platform",
+        image: "https://i.ibb.co.com/RMkRL8w/scholarstream.jpg",
+        details:
+          "A modern environmental organization platform focused on promoting sustainability, volunteer engagement, and community-driven initiatives, built with Next.js.",
+        features: [
+          "Role-based Dashboard (Student, Moderator, Admin)",
+          "Secure Payment Gateway integration with Stripe",
+          "Interactive analytics using Recharts",
+          "Admin control for scholarship verification",
+        ],
+        tech: [
+          "Next.js 16",
+          "React",
+          "Node",
+          "NextAuth",
+          "Tailwind CSS",
+        ],
+        github: "https://github.com/mahfujaakthermoury/NatureBloom-Trust",
+        live: "https://comforting-rugelach-df2edf.netlify.app/",
+      },
+    };
+
+    function openModal(id) {
+      const modal = document.getElementById("projectModal");
+      const body = document.getElementById("modalBody");
+      const data = projectData[id];
+
+      body.innerHTML = `
+    <div class="p-2">
+      <img src="${data.image
+        }" class="w-full h-64 md:h-96 object-cover rounded-[2rem] shadow-2xl" />
+    </div>
+    
+    <div class="p-8">
+      <div class="flex flex-wrap items-center justify-between gap-4 mb-8">
+        <div>
+           <h3 class="text-3xl font-bold text-white mb-2">${data.title}</h3>
+           <div class="flex gap-2">
+              ${data.tech
+          .slice(0, 3)
+          .map(
+            (t) =>
+              `<span class="text-xs text-[#C77A9B] font-medium">#${t}</span>`
+          )
+          .join("")}
+           </div>
+        </div>
+        <div class="flex gap-3">
+          <a href="${data.github
+        }" target="_blank" class="px-5 py-2.5 bg-[#343236] rounded-xl border border-[#4A4750] hover:bg-white/10 transition flex items-center gap-2 text-sm">
+             <i class="si si-github text-white text-lg group-hover:scale-110 transition"></i> GitHub
+          </a>
+          <a href="${data.live
+        }" target="_blank" class="primary-gradient px-6 py-2.5 rounded-xl font-bold shadow-lg shadow-purple-500/20 flex items-center gap-2 text-sm">
+             <i data-lucide="external-link" class="w-4 h-4"></i> Live Demo
+          </a>
+        </div>
+      </div>
+
+      <div class="flex flex-col gap-8">
+        <div>
+          <h4 class="text-white font-semibold mb-3 flex items-center gap-2">
+             Project Overview
+          </h4>
+          <p class="text-gray-400 leading-relaxed mb-6">${data.details}</p>
+          
+          <h4 class="text-white font-semibold mb-3 flex items-center gap-2">
+              Core Features
+          </h4>
+          <ul class="space-y-2">
+            ${data.features
+          .map(
+            (f) => `
+              <li class="flex items-start gap-2 text-gray-400 text-sm">
+                <span class="text-[#893C5D] text-2xl -mt-1">•</span> ${f}
+              </li>
+            `
+          )
+          .join("")}
+          </ul>
+        </div>
+
+        <div class="w-full">
+         <h4 class="text-white font-semibold mb-4 flex items-center gap-2">
+           Technologies
+         </h4>
+         <div class="flex flex-wrap gap-3"> ${data.tech
+          .map(
+            (t) => `
+            <span class="inline-block px-4 py-2 bg-[#343236] rounded-xl border border-[#4A4750] text-sm text-gray-300 hover:border-purple-500/50 hover:bg-white/10 transition-all duration-300">
+             ${t}
+            </span> `
+          )
+          .join("")}
+         </div>
+        </div>
+      </div>
+    </div>
+  `;
+
+      lucide.createIcons();
+
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+      document.body.style.overflow = "hidden";
+    }
+    function closeModal() {
+      const modal = document.getElementById("projectModal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+      document.body.style.overflow = "auto";
+    }
+  </script>
+</body>
+
+</html>

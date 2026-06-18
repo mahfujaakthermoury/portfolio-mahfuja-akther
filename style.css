@@ -1,0 +1,26 @@
+        @keyframes orbit {
+            from { transform: rotate(0deg) translateX(var(--orbit-radius)) rotate(0deg); }
+            to { transform: rotate(360deg) translateX(var(--orbit-radius)) rotate(-360deg); }
+        }
+        .orbiting-node {
+            --orbit-radius: 200px;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            margin: -32px;
+            will-change: transform;
+            transition: scale 0.3s ease;
+        }
+        @media (min-width: 1024px) {
+            .orbiting-node { --orbit-radius: 240px; }
+        }
+        @media (max-width: 640px) {
+            .orbiting-node { --orbit-radius: 140px; }
+        }
+        .orbiting-node:hover {
+            scale: 1.1;
+            z-index: 50;
+        }
+        .glow-yellow { filter: drop-shadow(0 0 12px rgba(255, 215, 0, 0.4)); }
+        .glow-green { filter: drop-shadow(0 0 12px rgba(119, 221, 109, 0.4)); }
+        .glow-blue { filter: drop-shadow(0 0 12px rgba(20, 216, 255, 0.4)); }
